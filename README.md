@@ -118,3 +118,22 @@ Class ini adalah inti dari program yang mengelola semua operasi data mahasiswa.
 - Meminta input data baru (boleh dikosongkan jika tidak ingin mengubah)
 - Mengupdate data yang diubah
 - Jika tidak ditemukan, menampilkan pesan error
+
+## Contoh Output:
+
+<img width="559" height="380" alt="Hasil_P1" src="https://github.com/user-attachments/assets/3c88fe77-9bfd-4a95-95a3-fd6fd022c74c" />
+
+<img width="1414" height="828" alt="Hasil_P2" src="https://github.com/user-attachments/assets/fb10aedd-d1f0-4a41-8816-cca2cf34aacd" />
+
+<img width="593" height="304" alt="Hasil_P3" src="https://github.com/user-attachments/assets/f1be5828-600e-48aa-b3bf-d92bbac2071d" />
+
+<img width="593" height="396" alt="Hasil_P4" src="https://github.com/user-attachments/assets/baa77092-e12d-4d04-987e-89eaf020b6ef" />
+
+
+## Konsep OOP yang Digunakan
+
+1. Encapsulation: Data dan method dibungkus dalam satu class
+   
+3. Abstraction: User tidak perlu tahu detail implementasi internal
+   
+5. Data Hiding: Data mahasiswa disimpan dalam atribut class
